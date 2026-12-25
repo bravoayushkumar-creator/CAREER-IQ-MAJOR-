@@ -13,6 +13,7 @@
 [![Open PPT PDF](https://img.shields.io/badge/📄_OPEN_PPT_(PDF)-20_Slides-2563EB?style=for-the-badge)](https://github.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/blob/main/PPT/CAREER_IQ_Major_Project_CA301P.pdf)
 [![Open PPT Online](https://img.shields.io/badge/📊_VIEW_PPT_ONLINE-PowerPoint_Web-D24726?style=for-the-badge)](https://view.officeapps.live.com/op/view.aspx?src=https://raw.githubusercontent.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/main/PPT/CAREER_IQ_Major_Project_CA301P.pptx)
 [![Open Report PDF](https://img.shields.io/badge/📘_OPEN_REPORT_(PDF)-74_Pages-059669?style=for-the-badge)](https://github.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/blob/main/Report/CAREER_IQ_Major_Project_Report_CA301P.pdf)
+[![Open SRS PDF](https://img.shields.io/badge/📋_OPEN_SRS_(PDF)-12_Pages-7C3AED?style=for-the-badge)](https://github.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/blob/main/SRS/CAREER_IQ_SRS_Document_12_Pages.pdf)
 [![Java 17](https://img.shields.io/badge/Java-17_LTS-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![React 19](https://img.shields.io/badge/React-19.2.8-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
@@ -29,6 +30,7 @@
 | **Live Full-Stack App (Recommended)** | [https://skillforge-ai-ochre.vercel.app](https://skillforge-ai-ochre.vercel.app) | React/Vite **frontend** + Spring Boot **container backend** on **Vercel Services** + **Neon PostgreSQL** database (same domain, zero CORS issues) |
 | **Backend Health API** | [https://skillforge-ai-ochre.vercel.app/api/health](https://skillforge-ai-ochre.vercel.app/api/health) | Live status check (`UP`, AI mode, timestamp) |
 | **AWS Amplify Hosting** | [https://skill-forge.amplify.app](https://skill-forge.amplify.app) | Alternate frontend deployment on **AWS Amplify** *(requires `VITE_API_URL` env var pointing to a live backend URL with CORS enabled)* |
+| **SRS Document (12 Pages PDF)** | [Open SRS PDF](./SRS/CAREER_IQ_SRS_Document_12_Pages.pdf) • [Editable DOCX](./SRS/CAREER_IQ_SRS_Document_12_Pages.docx) • [Direct Download](https://raw.githubusercontent.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/main/SRS/CAREER_IQ_SRS_Document_12_Pages.pdf) | Complete 12-page IEEE 830-1998 Software Requirements Specification |
 | **Project Report (PDF)** | [Open Report](./Report/CAREER_IQ_Major_Project_Report_CA301P.pdf) • [Direct Download](https://raw.githubusercontent.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/main/Report/CAREER_IQ_Major_Project_Report_CA301P.pdf) | Complete 74-page Major Project report (`CA301P`) |
 | **Presentation Deck (PDF)** | [Open PPT PDF](./PPT/CAREER_IQ_Major_Project_CA301P.pdf) • [Direct Download](https://raw.githubusercontent.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/main/PPT/CAREER_IQ_Major_Project_CA301P.pdf) | 20-slide presentation in crisp, ready-to-view PDF format |
 | **Presentation Deck (PPTX)** | [View Slides Online](https://view.officeapps.live.com/op/view.aspx?src=https://raw.githubusercontent.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/main/PPT/CAREER_IQ_Major_Project_CA301P.pptx) • [Direct Download](https://raw.githubusercontent.com/bravoayushkumar-creator/CAREER-IQ-MAJOR-/main/PPT/CAREER_IQ_Major_Project_CA301P.pptx) | Editable 20-slide PowerPoint presentation with screenshots & diagrams |
@@ -204,6 +206,9 @@ CAREER-IQ-MAJOR-/
 │   └── CAREER_IQ_Major_Project_CA301P.pptx      # 20-slide Presentation (Editable PPTX)
 ├── Report/
 │   └── CAREER_IQ_Major_Project_Report_CA301P.pdf # 74-page Major Project Report (PDF)
+├── SRS/
+│   ├── CAREER_IQ_SRS_Document_12_Pages.pdf       # 12-page IEEE 830 SRS (PDF)
+│   └── CAREER_IQ_SRS_Document_12_Pages.docx      # 12-page IEEE 830 SRS (Editable DOCX)
 ├── docs/
 │   └── screenshots/                              # Architecture, UML & UI captures
 ├── vercel.json                  # Vercel Services multi-service config (frontend + backend)
