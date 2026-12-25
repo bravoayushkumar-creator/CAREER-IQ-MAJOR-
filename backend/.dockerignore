@@ -1,0 +1,6 @@
+.maven/
+target/
+data/
+uploads/
+*.log
+.env

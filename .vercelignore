@@ -1,0 +1,10 @@
+backend/.maven
+backend/data
+backend/target
+backend/uploads
+frontend/node_modules
+frontend/dist
+.env
+.env.local
+.env*.local
+*.log
