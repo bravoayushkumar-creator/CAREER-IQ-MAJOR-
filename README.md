@@ -25,8 +25,9 @@
 | **Live Full-Stack App (Recommended)** | [https://skillforge-ai-ochre.vercel.app](https://skillforge-ai-ochre.vercel.app) | React/Vite **frontend** + Spring Boot **container backend** on **Vercel Services** + **Neon PostgreSQL** database (same domain, zero CORS issues) |
 | **Backend Health API** | [https://skillforge-ai-ochre.vercel.app/api/health](https://skillforge-ai-ochre.vercel.app/api/health) | Live status check (`UP`, AI mode, timestamp) |
 | **AWS Amplify Hosting** | [https://skill-forge.amplify.app](https://skill-forge.amplify.app) | Alternate frontend deployment on **AWS Amplify** *(requires `VITE_API_URL` env var pointing to a live backend URL with CORS enabled)* |
-| **Project Report (PDF)** | [`docs/CAREER_IQ_Major_Project_Report_CA301P.pdf`](./docs/CAREER_IQ_Major_Project_Report_CA301P.pdf) | Complete 74-page Major Project report (`CA301P`) |
-| **Presentation Deck (20 Slides PPTX)** | [`docs/CAREER_IQ_Major_Project_CA301P.pptx`](./docs/CAREER_IQ_Major_Project_CA301P.pptx) | Viva-ready 20-slide presentation with screenshots & diagrams |
+| **Project Report (PDF)** | [`Report/CAREER_IQ_Major_Project_Report_CA301P.pdf`](./Report/CAREER_IQ_Major_Project_Report_CA301P.pdf) | Complete 74-page Major Project report (`CA301P`) |
+| **Presentation Deck (PDF)** | [`PPT/CAREER_IQ_Major_Project_CA301P.pdf`](./PPT/CAREER_IQ_Major_Project_CA301P.pdf) | 20-slide presentation in crisp, ready-to-view PDF format |
+| **Presentation Deck (Editable PPTX)** | [`PPT/CAREER_IQ_Major_Project_CA301P.pptx`](./PPT/CAREER_IQ_Major_Project_CA301P.pptx) | Editable 20-slide PowerPoint presentation with screenshots & diagrams |
 
 ---
 
@@ -194,10 +195,13 @@ CAREER-IQ-MAJOR-/
 │   ├── src/pages/               # Dashboard & all 13 feature modules
 │   ├── src/services/api.js      # Smart same-origin / localhost Axios client
 │   └── vercel.json              # Standalone frontend SPA rewrite config
+├── PPT/
+│   ├── CAREER_IQ_Major_Project_CA301P.pdf       # 20-slide Presentation (PDF)
+│   └── CAREER_IQ_Major_Project_CA301P.pptx      # 20-slide Presentation (Editable PPTX)
+├── Report/
+│   └── CAREER_IQ_Major_Project_Report_CA301P.pdf # 74-page Major Project Report (PDF)
 ├── docs/
-│   ├── CAREER_IQ_Major_Project_Report_CA301P.pdf   # 74-page Major Project Report
-│   ├── CAREER_IQ_Major_Project_CA301P.pptx         # 20-slide Presentation Deck
-│   └── screenshots/                                # Architecture, UML & UI captures
+│   └── screenshots/                              # Architecture, UML & UI captures
 ├── vercel.json                  # Vercel Services multi-service config (frontend + backend)
 ├── render.yaml                  # Render Blueprint (Spring Boot + PostgreSQL)
 ├── docker-compose.yml           # Local full-stack Docker setup (PostgreSQL 15 + Nginx)
